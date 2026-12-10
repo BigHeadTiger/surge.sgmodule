@@ -1,4 +1,4 @@
-# NAME: Emby
+## NAME: Emby
 
 DOMAIN,emby.enjoyit.eu.org
 DOMAIN,emby.lcloud.wiki
@@ -43,5 +43,6 @@ DOMAIN-SUFFIX,emby.60442173.xyz
 DOMAIN-SUFFIX,vipdc.covh.eu.org
 DOMAIN-SUFFIX,test.inemby.us.ci
 DOMAIN-SUFFIX,ltx.niubi.us.kg
+DOMAIN-SUFFIX,cf.imetyou.top
 PROCESS-NAME,SenPlayer.app
 PROCESS-NAME,SenPlayer
