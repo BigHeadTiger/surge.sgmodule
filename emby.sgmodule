@@ -30,5 +30,6 @@ DOMAIN-SUFFIX,emby.yusen.cc.cd,DIRECT
 DOMAIN-SUFFIX,yuchu.yusen.cc.cd,DIRECT
 DOMAIN-SUFFIX,9527.yusen.cyou,DIRECT
 DOMAIN-SUFFIX,yuchu.tv,DIRECT
+DOMAIN-SUFFIX,cdn.aurx.top,DIRECT
 [MITM]
 hostname = %APPEND% emby.media, embyapp.com
